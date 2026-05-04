@@ -30,7 +30,7 @@ class User:
         return "*" * len(self._password)
     @password.setter
     def password(self, value):  
-        self._passwd = value
+        self._password = value
 
     @property
     def grade(self):   
